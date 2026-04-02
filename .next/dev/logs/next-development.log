@@ -1,0 +1,127 @@
+[00:00:08.320] Server  ERROR   (node:46800) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[00:00:08.324] Server  LOG      ✓ Ready in 6.5s
+[00:00:11.341] Server  LOG      ○ Compiling / ...
+[00:00:17.577] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:17.720] Browser WARN    Image with src "/hero-desktop.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:17.720] Browser WARN    Image with src "/hero-desktop.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:18.373] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:31.303] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:31.435] Browser WARN    Image with src "/hero-desktop.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:01:21.895] Browser WARN    Image with src "/hero-mobile.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:10:14.722] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:21.022] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:48.988] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:01.715] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:03.301] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:17.763] Browser ERROR   uncaughtError: Error: link is a void element tag and must neither have `children` nor use `dangerouslySetInnerHTML`.
+[00:13:18.412] Server  ERROR   E:\tsTttt\ttt9\test2\nextjs-dashboard\node_modules\.pnpm\next@16.0.10_react-dom@19.2.0_react@19.2.0__react@19.2.0\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:13:18.417] Server  ERROR    ⨯ Error: link is a self-closing tag and must neither have `children` nor use `dangerouslySetInnerHTML`.
+[00:13:18.517] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:18.517] Browser ERROR   uncaughtError: Error: link is a void element tag and must neither have `children` nor use `dangerouslySetInnerHTML`.
+[00:13:55.321] Server  LOG      ✓ Compiled in 149ms
+[00:13:55.678] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:56.878] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:27.341] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:32.826] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:33.837] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:38.845] Server  LOG      ✓ Compiled in 60ms
+[00:14:38.941] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:40.505] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:41.394] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:43.055] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:37.785] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:39.262] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:57.455] Server  LOG      ✓ Compiled in 79ms
+[00:19:34.442] Server  LOG      ✓ Compiled in 105ms
+[00:19:34.598] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:34.667] Server  LOG      ✓ Compiled in 117ms
+[00:37:39.623] Server  LOG      ✓ Compiled in 107ms
+[00:39:42.674] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:39:42.813] Browser WARN    Image with src "/hero-desktop.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:39:42.813] Browser WARN    Image with src "/hero-desktop.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:04.908] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:12.789] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:21.665] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:23.388] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:38.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:33.039] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:14:10
+Ecmascript file had an error
+  12 | } from '@heroicons/react/24/outline';
+  13 | import  Link  from 'next/link';
+> 14 | import { usePathname } from 'next/navigation';
+     |          ^^^^^^^^^^^
+  15 |
+  16 | // Map of links to display in the side navigation.
+  17 | // Depending on the size of the application, this would be stored in a database.
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/dashboard/layout.tsx
+[00:43:40.097] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:14:1
+Export default doesn't exist in target module
+  12 | } from '@heroicons/react/24/outline';
+  13 | import  Link  from 'next/link';
+> 14 | import  usePathname  from 'next/navigation';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 |
+  16 | // Map of links to display in the side navigation.
+  17 | // Depending on the size of the application, this would be stored in a database.
+
+The export default was not found in module [project]/node_modules/.pnpm/next@16.0.10_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/api/navigation.react-server.js [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/dashboard/layout.tsx
+[00:43:47.593] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:14:10
+Ecmascript file had an error
+  12 | } from '@heroicons/react/24/outline';
+  13 | import  Link  from 'next/link';
+> 14 | import { usePathname } from 'next/navigation';
+     |          ^^^^^^^^^^^
+  15 |
+  16 | // Map of links to display in the side navigation.
+  17 | // Depending on the size of the application, this would be stored in a database.
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/dashboard/layout.tsx
+[00:44:01.263] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:14:10
+Ecmascript file had an error
+  12 | } from '@heroicons/react/24/outline';
+  13 | import  Link  from 'next/link';
+> 14 | import { usePathname } from 'next/navigation';
+     |          ^^^^^^^^^^^
+  15 |
+  16 | // Map of links to display in the side navigation.
+  17 | // Depending on the size of the application, this would be stored in a database.
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/dashboard/layout.tsx
+[00:44:42.743] Server  LOG      ✓ Compiled in 308ms
+[00:47:54.987] Server  LOG      ✓ Compiled in 156ms
+[00:48:11.646] Server  LOG      ✓ Compiled in 60ms
+[00:48:45.358] Server  LOG      ✓ Compiled in 55ms
